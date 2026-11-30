@@ -1,0 +1,11 @@
+# Fichiers temporaires Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données téléchargées pendant les TD
+*.csv
+
+# Système
+.DS_Store
+Thumbs.db
